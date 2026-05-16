@@ -95,12 +95,12 @@ function animate()
 	
 	
 
-	while(platform1.hitTestPoint(player.bottom()) && player.vy >=0 )
-	{
-		player.canJump = true;
-		player.y--;
-		player.vy = 0;
-	}
+	while(platform1.hitTestPoint(player.bottom()) && player.vy >= 0 && !s)
+{
+	player.canJump = true;
+	player.y--;
+	player.vy = 0;
+}
 	
 	
 
